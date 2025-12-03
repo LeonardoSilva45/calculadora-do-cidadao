@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora do Cidadão</title>
+    <link rel="stylesheet" href="./stayle.css">
+    <script src="./calculadora.js"defer></script>
+</head>
+<body>
+
+    <h1>Calculadora do Cidadão</h1>
+
+    <label>Escolha o cálculo:</label>
+    <select id="tipo" onchange="mostrarCampos()">
+        <option value="depositos">Depósitos Regulares</option>
+        <option value="financiamento">Financiamento</option>
+        <option value="futuro">Valor Futuro</option>
+    </select>
+
+    <div id="campos"></div>
+
+    <button onclick="calcular()">Calcular</button>
+
+    <h2 id="resultado"></h2>
+
+    
+</body>
+</html>
